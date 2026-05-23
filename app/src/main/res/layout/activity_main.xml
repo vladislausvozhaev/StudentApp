@@ -1,0 +1,286 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Приложение для студентов
+            РТУ МИРЭА"
+            android:textSize="22sp"
+            android:gravity="center"
+            android:padding="16dp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="12dp">
+
+            <Button
+                android:id="@+id/btnShowWeb"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Сайт университета"
+                android:layout_marginBottom="8dp"/>
+
+            <Button
+                android:id="@+id/btnShowMedia"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Текущая музыка на звонке"
+                android:layout_marginBottom="8dp"/>
+
+            <Button
+                android:id="@+id/btnShowAnimation"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Анимации"
+                android:layout_marginBottom="8dp"/>
+
+            <Button
+                android:id="@+id/btnShowNotification"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Уведомления от университета"/>
+
+            <Button
+                android:id="@+id/btnShowJson"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Работа с JSON"
+                android:layout_marginTop="8dp"/>
+
+            <Button
+                android:id="@+id/btnShowProvider"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Провайдер контента"
+                android:layout_marginTop="8dp"/>
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/sectionWebView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:visibility="gone">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Сайт университета"
+                android:textSize="16sp"
+                android:gravity="center"
+                android:padding="8dp"/>
+
+            <WebView
+                android:id="@+id/webview"
+                android:layout_width="match_parent"
+                android:layout_height="500dp"/>
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/sectionMedia"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:padding="24dp"
+            android:visibility="gone">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Текущая музыка на звонке"
+                android:textSize="18sp"
+                android:gravity="center"
+                android:layout_marginBottom="16dp"/>
+
+            <ImageView
+                android:id="@+id/discImageView"
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                android:src="@drawable/hor_aleks"
+                android:background="@drawable/circle_background"
+                android:padding="20dp"
+                android:layout_marginBottom="16dp"/>
+
+            <Button
+                android:id="@+id/playButton"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Воспроизвести/Пауза"/>
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/sectionAnimation"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:padding="24dp"
+            android:visibility="gone">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Анимации"
+                android:textSize="18sp"
+                android:gravity="center"
+                android:layout_marginBottom="16dp"/>
+
+            <Button
+                android:id="@+id/fadeButton"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Анимация прозрачности"
+                android:layout_marginBottom="24dp"/>
+
+            <TextView
+                android:id="@+id/scaleTextView"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Увеличение текста"
+                android:textSize="18sp"/>
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/sectionNotification"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:padding="24dp"
+            android:visibility="gone">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Уведомления от университета"
+                android:textSize="18sp"
+                android:gravity="center"
+                android:layout_marginBottom="16dp"/>
+
+            <Button
+                android:id="@+id/notifyButton"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Отправить уведомление"
+                android:layout_marginBottom="12dp"/>
+
+            <Button
+                android:id="@+id/delayedNotifyButton"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Отложенное (через 10 секунд)"/>
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/sectionJson"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="24dp"
+            android:visibility="gone">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Работа с JSON"
+                android:textSize="18sp"
+                android:gravity="center"
+                android:layout_marginBottom="16dp"/>
+
+            <EditText
+                android:id="@+id/etStudentName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Имя студента"
+                android:layout_marginBottom="8dp"/>
+
+            <EditText
+                android:id="@+id/etStudentAge"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Возраст"
+                android:inputType="number"
+                android:layout_marginBottom="8dp"/>
+
+            <EditText
+                android:id="@+id/etStudentEmail"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Email"
+                android:layout_marginBottom="16dp"/>
+
+            <Button
+                android:id="@+id/btnSaveJson"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Сохранить в JSON"
+                android:layout_marginBottom="8dp"/>
+
+            <Button
+                android:id="@+id/btnLoadJson"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Загрузить из JSON"
+                android:layout_marginBottom="16dp"/>
+
+            <TextView
+                android:id="@+id/tvJsonResult"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Результат появится здесь"
+                android:textSize="16sp"
+                android:padding="12dp"/>
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/sectionProvider"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="24dp"
+            android:visibility="gone">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Провайдер контента"
+                android:textSize="18sp"
+                android:gravity="center"
+                android:layout_marginBottom="16dp"/>
+
+            <Button
+                android:id="@+id/btnAddStudent"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Добавить студента в БД"
+                android:layout_marginBottom="8dp"/>
+
+            <TextView
+                android:id="@+id/tvProviderResult"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Результат появится здесь"
+                android:textSize="16sp"
+                android:padding="12dp"/>
+
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>
